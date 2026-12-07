@@ -1,4 +1,65 @@
 [
+    
+  {
+        "title": "Pina Hentschel and David Graf present at the 12th DokMa Symposium at GEOMAR",
+        "date": "December 3, 2026",
+        "content": "Pina and David presented their PhD projects at the 12th DokMa Symposium, organized by the Marine Evolutionary Ecology research unit at GEOMAR to share ongoing research and foster scientific exchange."
+      },
+  {
+        "title": "Seminar talk at the University of Potsdam",
+        "date": "November 23, 2026",
+        "content": "Timo Rittweg gave a seminar talk at the Ecology and Conservation Department of the University of Potsdam. The talk was titled 'From individuals to ecosystems: Niche use dynamics inferred from archival tissure analysis'.",
+        "images": [
+            {
+           "url": "Assets/Images/Timo1.webp", "alt": "2026 Seminar talk", "caption": "Timo Rittweg at the University of Potsdam."
+           }
+        ]
+      },
+  {
+        "title": "Alkor cruise Al664",
+        "date": "November 16, 2026",
+        "content": "During a recent cruise aboard the research vessel Alkor, the team successfully maintained several receivers and tagged several fish species as part of the SCHUFI project.",
+        "images": [
+            {
+           "url": "Assets/Images/AL664_1.webp",
+           "alt": "2026 Alkor Cruise",
+           "caption": "Rescuing a receiver with the help of a ROV"
+           },
+           {
+           "url": "Assets/Images/AL664_2.webp",
+           "alt": "2026 Alkor Cruise",
+           "caption": "View of the Alkor's deck during the cruise"
+           }
+        ]
+      }, 
+  {
+        "title": "Anne Eilrich and Pina Hentschel present at WCMB 2026",
+        "date": "November 16, 2026",
+        "content": "Anne and Pina presented their M.Sc. thesis results at the 7th World Conference on Marine Biodiversity in Bruges, Belgium. It was a great international stage to present their work and connect with other researchers in the field of marine biodiversity. Both secured a travel grant by FYORD, so you can read more about their experience here: <a href='https://www.uni-kiel.de/de/fyord/detailansicht/news/fyord-travel-grant-pina-hentschel-und-anne-eilrich-bei-der-wcmb-2026-in-bruegge-belgien'>Anne and Pina at WCMB 2026</a>."
+      },
+  {
+        "title": "Hanna Rudnick and Timo Rittweg present at the 22nd GFI Symposium",
+        "date": "November 13, 2026",
+        "content": "Hanna and Timo presented the SCHUFI project and GATE at the 22nd annual symposium of the German Ichtyological Society (GFI) in Bonn, Germany. Timo was officially appointed social media officer of the GFI, while Hanna joined the GFI as a new member. What a fun symposium!",
+        "images": [
+            {
+           "url": "Assets/Images/HannaGFI.webp",
+           "alt": "2026 GFI Symposium",
+           "caption": "Hanna presenting SCHUFI"
+           },
+           {
+           "url": "Assets/Images/TimoGFI.webp",
+           "alt": "2026 GFI Symposium",
+           "caption": "Timo presenting GATE"
+           }
+        ]   
+      },
+
+  {
+        "title": "Back to Helgoland",
+        "date": "October 29, 2026",
+        "content": "The lab headed out to Helgoland for some receiver maintenance. It was a great chance to get back out in the field, check the receivers and enjoy some fresh sea air along the way."
+      },
   {
         "title": "Attending ETN Syposium 2026",
         "date": "October 13, 2026",
@@ -9,7 +70,21 @@
            }
         ]
       },
-  
+  {
+        "title": "GATE at the Meeresumwelt-Symposium 2026 in Hamburg",
+        "date": "September 8, 2026",
+        "content": "Christopher Monk and Felix Mittermayer-Schmittmann presented GATE at the 35th Meeresumweltsymposium organised by the BSH in Hamburg.",
+        "images": [
+            {
+           "url": "Assets/Images/CM_FM_Meeressymposium.webp", "alt": "2026 Gate @ Meeresumwelt-Symposium", "caption": "GATE @ the 35th Meeresumweltsymposium"
+           }
+        ]
+      },
+  {
+        "title": "Fieldwork on Helgoland",
+        "date": "June 21, 2026",
+        "content": "The lab successfully completed a fieldwork trip to Helgoland, Germany. The team caught and tagged several fish species and we are exited to see what the data will reveal about their behaviour"
+      },
   {
         "title": "Anne defends thesis",
         "date": "June 17, 2026",
@@ -19,6 +94,11 @@
            "url": "Assets/Images/Anne_defense.webp", "alt": "2026 Anne Defense", "caption": "Congrats Anne!!"
            }
         ]
+      },
+  {
+        "title": "Alkor cruise AL652",
+        "date": "May 9, 2026",
+        "content": "During a recent cruise aboard the research vessel Alkor, the team successfully maintained several receivers as part of the SCHUFI project. The cruise was a great chance to get back out in the field and check on our equipment."
       },
   {
         "title": "Anne Eilrich presents at ECSC",
@@ -101,12 +181,6 @@
         "date": "October 6, 2025",
         "content": "Fenja-Marie Möller successfully defended her Master's thesis, 'Monitoring the Danish Straits Using Actoustic Telemetry to Understand How Environmental Drivers Influence Fish Migrations In A Major Swimway', today. Way to go Fenja!!"
       },
-  
-  
-  
-  
-  
-  
   {
         "title": "Back to Helgoland",
         "date": "September 14, 2025",

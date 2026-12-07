@@ -40,10 +40,9 @@
         "name": "Hanna Rudnick",
         "role": "Scientist",
         "photo": "Assets/Member_Photos/HannaRudnick.webp",
-        "focus": "Fish aging methods, otolith microchemistry",
+        "focus": "Ecology and biology of adult fish and fish larvae, fish ageing, otolith microchemistry, movement ecology",
         "links": [
           {"type": "email", "url": "mailto:hrudnick@geomar.de"},
-          {"type": "cv", "url": "https://drive.google.com/file/d/1JIEHMCFD27F7OTYKRYiyikqtf_Suq8qR/view"},
           {"type": "scholar", "url": "https://scholar.google.de/citations?hl=de&view_op=list_works&gmla=AL3_ziia3o80UbwbfSzwbQyS34KSXX7er7DxLPDSz0-pUXNYFHRhMYK3MKHuE_B-V8zF_Pbj2H_MnJs3chA2CM0cplaOBD0oU1Y&user=N2SwFAYAAAAJ"},
           {"type": "researchgate", "url": "https://www.researchgate.net/profile/Hanna-Rudnick"},
           {"type": "linkedin", "url": "https://www.linkedin.com/in/hanna-rudnick-01397233a"}

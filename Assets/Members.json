@@ -90,18 +90,6 @@
           {"type": "website", "url": "https://davidrmgraf.github.io"}
         ]
       },
-      
-        {
-        "name": "Peer Krause",
-        "role": "M.Sc. student",
-        "photo": "Assets/Member_Photos/PeerKrause.webp",
-        "focus": "Acoustic Telemetry, Data Management, Receiver Deployment",
-        "links": [
-          {"type": "email", "url": "mailto:peer.krause.research@gmail.com "},
-          {"type": "researchgate", "url": "https://www.researchgate.net/profile/Peer-Krause"},
-          {"type": "linkedin", "url": "https://www.linkedin.com/in/peer-krause-309168293"}
-        ]
-      },
 
       {
         "name": "Jule Wirries",
@@ -116,7 +104,7 @@
 
     {
         "name": "Eric Otten",
-        "role": "B.Sc. student",
+        "role": "M.Sc. student",
         "photo": "Assets/Member_Photos/EricOtten.webp",
         "focus": "Fish ecology, non-lethal sex identification",
         "links": [
@@ -126,7 +114,19 @@
       }
     ],
     "past": [
-    {
+      {
+        "name": "Peer Krause",
+        "role": "M.Sc. student",
+        "photo": "Assets/Member_Photos/PeerKrause.webp",
+        "focus": "Acoustic Telemetry, Data Management, Receiver Deployment",
+        "links": [
+          {"type": "email", "url": "mailto:peer.krause.research@gmail.com "},
+          {"type": "researchgate", "url": "https://www.researchgate.net/profile/Peer-Krause"},
+          {"type": "linkedin", "url": "https://www.linkedin.com/in/peer-krause-309168293"}
+        ]
+      },
+
+      {
         "name": "Anne Eilrich",
         "role": "M.Sc. student",
         "photo": "Assets/Member_Photos/AnneEilrich.webp",
